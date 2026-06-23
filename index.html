@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>prova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="tela-inicial">
+        <div class="logo-container">
+            <h1>POKÉMON</h1>
+            <p>Memory Game</p>
+        </div>
+        <div class="form-grupo">
+            <label for="input-nome">Seu nome:</label>
+            <input type="text" id="input-nome">
+            <button id="iniciarJogo">Iniciar Jogo</button>
+        </div>
+    </div>
+
+    <div id="hud">
+        <div class="hud-item"><span id="hud-nome"></span></div>
+        <div class="hud-item"><span id="hud-timer">00:00</span></div>
+        <div class="hud-item"><span id="hud-pares">0 / 10</span></div>
+    </div>
+
+    <div id="grid-cartas"></div>
+
+    <div id="tela-final" class="hidden">
+        <div class="resultado-container">
+            <h2>Você venceu!</h2>
+            <div id="score-final">0 pts</div>
+            <div id="tempo-final">Tempo: 00:00</div>
+            <button id="reiniciarJogo">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
